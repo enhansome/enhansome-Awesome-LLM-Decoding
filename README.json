@@ -23,7 +23,7 @@
                     "open_issues": 9,
                     "owner": "voidism",
                     "repo": "DoLa",
-                    "stars": 563,
+                    "stars": 562,
                     "topics": [
                       "factuality",
                       "hallucinations",
@@ -335,7 +335,7 @@
                     "open_issues": 3,
                     "owner": "yangkevin2",
                     "repo": "naacl-2021-fudge-controlled-generation",
-                    "stars": 104,
+                    "stars": 103,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:04:37.973Z"
@@ -534,7 +534,7 @@
                     "open_issues": 104,
                     "owner": "SafeAILab",
                     "repo": "EAGLE",
-                    "stars": 2586,
+                    "stars": 2588,
                     "topics": [
                       "large-language-models",
                       "llm-inference",
@@ -559,7 +559,7 @@
                     "open_issues": 104,
                     "owner": "SafeAILab",
                     "repo": "EAGLE",
-                    "stars": 2586,
+                    "stars": 2588,
                     "topics": [
                       "large-language-models",
                       "llm-inference",
@@ -580,7 +580,7 @@
                     "id": 160988469,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T21:01:15Z",
+                    "last_commit": "2026-12-01T03:56:12Z",
                     "open_issues": 252,
                     "owner": "flexflow",
                     "repo": "flexflow-train",
@@ -1402,7 +1402,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:14:36.493Z",
+    "last_updated": "2026-12-01T06:01:54.132Z",
     "original_repository_info": {
       "archived": false,
       "description": "📜 Paper list on decoding methods for LLMs and LVLMs ",
