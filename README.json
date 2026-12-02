@@ -23,7 +23,7 @@
                     "open_issues": 9,
                     "owner": "voidism",
                     "repo": "DoLa",
-                    "stars": 562,
+                    "stars": 563,
                     "topics": [
                       "factuality",
                       "hallucinations",
@@ -111,7 +111,7 @@
                     "open_issues": 1,
                     "owner": "xhan77",
                     "repo": "context-aware-decoding",
-                    "stars": 56,
+                    "stars": 57,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:04:37.973Z"
@@ -252,7 +252,7 @@
                     "open_issues": 5,
                     "owner": "microsoft",
                     "repo": "monitors4codegen",
-                    "stars": 278,
+                    "stars": 279,
                     "topics": [
                       "ai",
                       "ai4code",
@@ -314,7 +314,7 @@
                     "open_issues": 10,
                     "owner": "huofushuo",
                     "repo": "SID",
-                    "stars": 141,
+                    "stars": 142,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:04:37.973Z"
@@ -534,7 +534,7 @@
                     "open_issues": 104,
                     "owner": "SafeAILab",
                     "repo": "EAGLE",
-                    "stars": 2588,
+                    "stars": 2587,
                     "topics": [
                       "large-language-models",
                       "llm-inference",
@@ -559,7 +559,7 @@
                     "open_issues": 104,
                     "owner": "SafeAILab",
                     "repo": "EAGLE",
-                    "stars": 2588,
+                    "stars": 2587,
                     "topics": [
                       "large-language-models",
                       "llm-inference",
@@ -580,11 +580,11 @@
                     "id": 160988469,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T03:56:12Z",
-                    "open_issues": 252,
+                    "last_commit": "2026-12-02T09:55:34Z",
+                    "open_issues": 253,
                     "owner": "flexflow",
                     "repo": "flexflow-train",
-                    "stars": 1901,
+                    "stars": 1902,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:04:37.973Z"
@@ -1402,7 +1402,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:01:54.132Z",
+    "last_updated": "2026-12-02T13:13:48.891Z",
     "original_repository_info": {
       "archived": false,
       "description": "📜 Paper list on decoding methods for LLMs and LVLMs ",

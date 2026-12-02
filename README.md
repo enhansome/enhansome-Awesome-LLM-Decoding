@@ -107,7 +107,7 @@ Model: ![](https://img.shields.io/badge/LLM-red)
 
 * **DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models**\
   *Yung-Sung Chuang, Yujia Xie, Hongyin Luo, Yoon Kim, James Glass, Pengcheng He*.
-  \[[pdf](https://arxiv.org/pdf/2309.03883)], \[[code](https://github.com/voidism/DoLa) ⭐ 562 | 🐛 9 | 🌐 Python | 📅 2026-07-12]
+  \[[pdf](https://arxiv.org/pdf/2309.03883)], \[[code](https://github.com/voidism/DoLa) ⭐ 563 | 🐛 9 | 🌐 Python | 📅 2026-07-12]
   ![](https://img.shields.io/badge/DoLa-blue)
   ![](https://img.shields.io/badge/ICLR2024-brown)
   ![](https://img.shields.io/badge/LLM-red)
@@ -135,7 +135,7 @@ Model: ![](https://img.shields.io/badge/LLM-red)
 
 * **Trusting Your Evidence: Hallucinate Less with Context-aware Decoding**\
   *Weijia Shi, Xiaochuang Han, Mike Lewis, Yulia Tsvetkov, Luke Zettlemoyer, Wen-tau Yih*.
-  \[[pdf](https://aclanthology.org/2024.naacl-short.69.pdf)], \[[code](https://github.com/xhan77/context-aware-decoding) ⭐ 56 | 🐛 1 | 🌐 Python | 📅 2024-11-18]
+  \[[pdf](https://aclanthology.org/2024.naacl-short.69.pdf)], \[[code](https://github.com/xhan77/context-aware-decoding) ⭐ 57 | 🐛 1 | 🌐 Python | 📅 2024-11-18]
   ![](https://img.shields.io/badge/CAD-blue)
   ![](https://img.shields.io/badge/NAACL2024-brown)
   ![](https://img.shields.io/badge/LLM-red)
@@ -252,7 +252,7 @@ Model: ![](https://img.shields.io/badge/LLM-red)
 
 * **Self-Introspective Decoding: Alleviating Hallucinations for Large Vision-Language Models**\
   *Fushuo Huo, Wenchao Xu, Zhong Zhang, Haozhao Wang, Zhicheng Chen, Peilin Zhao*.
-  \[[pdf](https://arxiv.org/pdf/2408.02032)], \[[code](https://github.com/huofushuo/SID) ⭐ 141 | 🐛 10 | 🌐 Python | 📅 2025-01-16]
+  \[[pdf](https://arxiv.org/pdf/2408.02032)], \[[code](https://github.com/huofushuo/SID) ⭐ 142 | 🐛 10 | 🌐 Python | 📅 2025-01-16]
   ![](https://img.shields.io/badge/SID-blue)
   ![](https://img.shields.io/badge/LVLM-red)
 
@@ -391,21 +391,21 @@ Model: ![](https://img.shields.io/badge/LLM-red)
 
 * **EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty**\
   *Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang*.
-  \[[pdf](https://arxiv.org/pdf/2401.15077)], \[[code](https://github.com/SafeAILab/EAGLE) ⭐ 2,588 | 🐛 104 | 🌐 Python | 📅 2026-02-20]
+  \[[pdf](https://arxiv.org/pdf/2401.15077)], \[[code](https://github.com/SafeAILab/EAGLE) ⭐ 2,587 | 🐛 104 | 🌐 Python | 📅 2026-02-20]
   ![](https://img.shields.io/badge/Eagle-blue)
   ![](https://img.shields.io/badge/ICML2024-brown)
   ![](https://img.shields.io/badge/LLM-red)
 
 * **EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees**\
   *Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang*.
-  \[[pdf](https://arxiv.org/pdf/2406.16858)], \[[code](https://github.com/SafeAILab/EAGLE) ⭐ 2,588 | 🐛 104 | 🌐 Python | 📅 2026-02-20]
+  \[[pdf](https://arxiv.org/pdf/2406.16858)], \[[code](https://github.com/SafeAILab/EAGLE) ⭐ 2,587 | 🐛 104 | 🌐 Python | 📅 2026-02-20]
   ![](https://img.shields.io/badge/Eagle-blue)
   ![](https://img.shields.io/badge/EMNLP2024-brown)
   ![](https://img.shields.io/badge/LLM-red)
 
 * **SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification**\
   *Xupeng Miao, Gabriele Oliaro, Zhihao Zhang, Xinhao Cheng, Zeyu Wang, Zhengxin Zhang, Rae Ying Yee Wong, Alan Zhu, Lijie Yang, Xiaoxiang Shi, Chunan Shi, Zhuoming Chen, Daiyaan Arfeen, Reyna Abhyankar, Zhihao Jia*.
-  \[[pdf](https://arxiv.org/pdf/2305.09781)], \[[code](https://github.com/flexflow/flexflow-train) ⭐ 1,901 | 🐛 252 | 🌐 C++ | 📅 2026-12-01]
+  \[[pdf](https://arxiv.org/pdf/2305.09781)], \[[code](https://github.com/flexflow/flexflow-train) ⭐ 1,902 | 🐛 253 | 🌐 C++ | 📅 2026-12-02]
   ![](https://img.shields.io/badge/Self--SpecInfer-blue)
   ![](https://img.shields.io/badge/ASPLOS2024-brown)
   ![](https://img.shields.io/badge/LLM-red)
@@ -871,4 +871,4 @@ numpages = {20}
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
